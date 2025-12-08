@@ -105,6 +105,7 @@ export default {
 .count_group {
   width: 100%;
   font-size: 20px;
+  
   margin-top: auto;
   display: flex;
   align-items: center;
